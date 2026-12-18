@@ -1,0 +1,10 @@
+Fotos del juego (ya puestas):
+
+  recuerdo1.jpg  -> "Las navidades en Casa"
+  recuerdo2.jpg  -> "Siempre juntos"
+  recuerdo3.jpg  -> "Gracias por todo"
+  recuerdo4.jpg  -> "La mejor receta"
+  familia.jpg    -> la foto del rompecabezas
+
+Opcional: si añades aquí  colonia-tovar.jpg , saldrá junto a la bola de nieve.
+Los títulos y textos se cambian en index.html, arriba del todo (CONFIG).

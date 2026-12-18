@@ -1,0 +1,13 @@
+Pon aquí tu gaita con este nombre exacto:   gaita.mp3
+
+Suena durante todo el juego sin cortarse:
+  - bajita mientras hacen la hallaca
+  - más fuerte al abrir cada recuerdo y en la mesa final (la hallaca en 3D)
+
+Si el archivo no está, suena una gaita hecha por el propio juego.
+
+Se ajusta en index.html, arriba del todo (CONFIG):
+  gaita: "musica/gaita.mp3",   -> el nombre del archivo
+  desde: 0,                    -> segundo en el que empieza (para saltarte la intro)
+  volumenBajo: 0.25,           -> volumen mientras cocinan (de 0 a 1)
+  volumenAlto: 0.9,            -> volumen en recuerdos y final (de 0 a 1)
